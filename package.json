@@ -1,0 +1,17 @@
+{
+  "name": "cube-survival-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android wrapper for Cube Survival HTML game",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}

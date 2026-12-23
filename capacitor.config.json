@@ -1,0 +1,6 @@
+{
+  "appId": "com.cubesurvival.game",
+  "appName": "Cube Survival",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
